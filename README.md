@@ -1,4 +1,4 @@
-## 🌱 still figuring this whole thing out 🌱
+## 🌱 Ondra je orel 🌱
 
 <!--
 **helecore/helecore** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
